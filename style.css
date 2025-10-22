@@ -1,0 +1,15 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+.bg-header {
+  background-color: #323f4b;
+}
+.bg-blue-message {
+  background-color: #47a3f3;
+}
+.bg-gray-message {
+  background-color: #52606d;
+}
+.bg-chat {
+  background-image: url("https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/chatbg.png");
+}
